@@ -1,0 +1,502 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+width:100vw;
+height:9vh;
+box-sizing: border-box;
+padding:5px;
+padding-left:20px;
+padding-right:20px;
+float:left;
+}
+
+header #brand{
+font-size: 3vw;
+float:left;
+color: darkblue;
+
+}
+
+header #mazahir-img{
+width: 50px;
+height:50px;
+}
+
+
+header #tag{
+font-family:Calibri;
+color: darkblue;
+font-size: 2vw;
+font-weight: bold;
+text-transform:capitalize ;
+
+}
+
+
+nav{
+display: flex;
+  justify-content: space-between;
+    align-items: center;
+width:100vw;
+height:10vh;
+padding: 20px;
+background-color:gold;
+}
+
+.box1{
+    width:400px;
+    height:40px;
+    /* border: 1px solid red; */
+}
+
+
+.search{
+width:310px;
+height:40px;
+text-align: center;
+font-size:16px;
+}
+
+.search_btn{
+width:60px;
+height:39px;
+font-size:14px;
+border: none;
+}
+
+.box2{
+    width: 750px;
+    height: 50px;
+    /* border: 1px solid rgb(33, 255, 25); */
+   
+}
+
+.nav_list{
+    display: flex;
+}
+
+nav ul #manue-list{
+   
+    width: 145px;
+    height: 40px;
+    background-color:white;
+    text-align: center;
+    padding: 10px;
+    margin: 1px;
+    list-style-type: none;
+
+}
+
+#nav-link{
+    text-decoration: none;
+    color:black;
+    font-size: 12px;
+}
+
+#manue-list:hover{
+    background-color: red;
+}
+
+.eng-manue{
+    position: relative;
+}
+
+.dropdownUl{
+ display: flex;
+ flex-direction:column;
+    list-style:none;
+  float: right;
+}
+
+#dropdown{
+    width: 190px;
+    height: 300px;
+    box-sizing: border-box;
+    /* position:absolute; */
+    top: 41px;
+    left: 0px;
+    display: none;
+     position: absolute;
+    z-index: 999;  /* marquee se upar */
+
+}
+
+
+
+#eng-list{
+    width:190px;
+    height: 50px;
+    box-sizing: border-box;
+    background-color: rgb(255, 255, 255);
+    padding-top: 15px;
+
+
+}
+#eng-list:hover{
+    background-color: red;
+}
+
+#eng-link{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: sans-serif;
+    
+  
+}
+hr{
+    margin: 0%;
+    padding: 0%;
+}
+
+.eng-manue:hover #dropdown{
+    display: block;
+}
+
+
+section{
+width:100%;
+height:1080px;
+float: left;
+}
+
+#first-div{
+width:100%;
+height:80px;
+background-color:darkblue;
+box-sizing: border-box;
+float: left;
+margin: 0%;
+padding: 0%;
+}
+
+#our-focus{
+    float: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 25px;
+       margin: 0%;
+    padding: 0%;
+    margin-left: 200px;
+     margin-top: 6px;
+}
+
+#first-table{
+    width:100%;
+    height:40px;
+     box-sizing: border-box;
+}
+
+#our-facilities{
+    float: right;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 25px;
+    margin: 0%;
+    padding: 0%;
+    margin-right: 185px;
+    margin-top: 6px;
+}
+
+#focus-table{
+    width:500px;
+    height:40px;
+    float: left;
+     box-sizing: border-box;
+     margin-right: 0%;
+     margin-left: 10px;
+}
+
+#facility-table{
+    width:500px;
+    height:40px;
+    float: right;
+    box-sizing: border-box;
+     margin-left: 0%;
+     margin-right: 10px;
+    
+}
+
+
+#focus-manue{
+    width:20%;
+    border:1px;
+    border-color: white;
+    border-style: solid;
+       color: white;
+       font-family: sans-serif;
+       font-size:15px ;
+       text-align: center;
+}
+
+#facility-manue{
+    width:20%;
+    border:1px;
+    border-color: white;
+    border-style: solid;
+     color: white;
+       font-family: sans-serif;
+       font-size:15px ;
+       text-align: center;
+}
+
+/* #second-div{
+    width: 100%;
+    height: 50px;
+    box-sizing: border-box;
+    float: left;
+    margin: 0%;
+    padding:0;
+
+
+} */
+ #second-div{
+    width: 100%;
+    height: 50px;
+    float: left;
+    margin: 0;
+    padding:10px;
+    position: relative;
+    z-index: 1;   /* peeche */
+}
+
+
+#marquee-line{
+    font-family: sans-serif;
+    font-size: 25px;
+    color: black;
+    text-transform: capitalize;
+
+}
+
+#imag-div{
+    float: left;
+    width:650px;
+    height: 390px;
+    box-sizing: border-box;
+    border: 1px;
+    border-style: solid;
+    border-color: gray;
+    margin: 0%;
+    padding: 0%;
+}
+
+#about-courses{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:orange;
+    text-align: center;
+    margin: 0%;
+    padding: 0%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#images{
+    width:200px;
+    height: 300px;
+    box-sizing: border-box;
+    margin-left: 10px;
+
+}
+
+#third-div{
+     width:149px;
+   height: 390px;
+    box-sizing: border-box;
+    float: left;
+    background-color:darkblue;
+    border: 1px;
+    border-color: gray;
+    border-style: solid;
+    margin: 0%;
+    padding: 0%;
+}
+
+#contact-us{
+    width:100%;
+    height:60px;
+    box-sizing: border-box;
+    background-color: yellow;
+    font-family: sans-serif;
+    font-size: 20px;
+    margin: 0%;
+padding-top: 20px;
+text-align: center;
+margin-bottom:0% ;
+}
+#contect-ancher{
+    text-decoration: none;
+    color:black;
+}
+pre{
+    margin: 0%;
+    padding: 0%;
+}
+h2{
+    font-size: 20px;
+    font-family: sans-serif;
+    color:yellow;
+    line-height: 40px;
+    margin: 0%;
+    padding: 0%;
+    margin-top: 0;
+    text-align: center;
+    text-transform: capitalize;
+
+}
+
+
+#about-div{
+    float: right;
+    width:552px;
+    height: 390px;
+    box-sizing: border-box;
+    border: 1px;
+    border-style: solid;
+    border-color: gray;
+    margin: 0%;
+    padding: 10px;
+}
+
+#about_us{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:orange;
+    text-align: center;
+    margin: 0%;
+    padding: 0%;
+    margin-top: 15px;
+
+}
+
+#about-deteils{
+    font-size: 15px;
+    font-family: sans-serif;
+    text-align:justify ;
+    line-height: 21px;
+    margin: 0%;
+    padding: 0%;
+
+}
+#fourth-div{
+    width:500px;
+    height: 560px;
+    box-sizing: border-box;
+    border: 1px;
+    border-style: solid;
+    border-color: lightgrey;
+    float: left;
+    padding: 10px;
+}
+.submit-details{
+     font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:orange;
+    text-align: center;
+    margin: 0%;
+    padding: 0%;
+    margin-top: 15px;
+}
+
+
+.form-manue{
+    font-family: sans-serif;
+    font-size: 20px;
+    text-transform: capitalize;
+    margin: 0%;
+    padding: 0%;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.enter-details{
+    float: right;
+    width:400px;
+    height:30px;
+    box-sizing: border-box;
+}
+
+textarea{
+     float: right;
+    width:400px;
+    height:50px;
+    box-sizing: border-box;
+}
+
+.get-addmission{
+    float: right;
+    margin-top: 15px;
+}
+
+footer{
+    width:100%;
+    height:200px;
+    box-sizing: border-box;
+    background-color: lightgray;
+    float: left;
+}
+
+.contact-div{
+      width:500px;
+    height:200px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+}
+
+.link-div{
+     width:500px;
+    height:200px;
+    box-sizing: border-box;
+    float: right;
+    padding: 20px;
+
+}
+
+.contact-heading{
+    font-family: sans-serif;
+    color: black;
+    text-align: center;
+    margin: 0%;
+    padding: 0%;
+    margin-bottom: 20px;
+}
+
+.contact-information{
+    font-size: 20px;
+    font-style: italic;
+}
+
+.creator-link{
+    text-decoration:none ;
+    color: black;
+}
+
+.creator{
+    font-size: 20px;
+    font-family: sans-serif;
+    color: black;
+    float: left;
+    margin-top: 150px;
+    margin-left: 40px;
+}
+.socila-images{
+    width:60px;
+    margin-left: 65px;
+}
+
+@media (max-width:360px){
+    
+    nav #search{
+        width:100vw
+    }
+
+}
